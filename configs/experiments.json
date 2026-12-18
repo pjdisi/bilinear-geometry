@@ -1,0 +1,95 @@
+{
+  "steps": 6000,
+  "batch_size": 100,
+  "weight_decay": 0.01,
+  "temperature": 0.1,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "ranks": [
+    2,
+    4,
+    8,
+    16,
+    64,
+    128,
+    256
+  ],
+  "backbones": {
+    "llama": {
+      "repo": "meta-llama/Llama-3.1-8B",
+      "reference_block": 12,
+      "blocks": 32,
+      "config_sha256": "54acfad3cffe057640904ca8a1e83525e6551c70c7a04c641f5a9eda0bbf64bd"
+    },
+    "mamba2_8b": {
+      "repo": "nvidia/mamba2-8b-3t-4k",
+      "reference_block": 21,
+      "blocks": 56,
+      "revision": "b915550c63ba9359f88f44d1f6a600d85af27302"
+    },
+    "llama70b": {
+      "repo": "meta-llama/Llama-3.1-70B",
+      "reference_block": 30,
+      "config_sha256": "37653c55ea907be0dc75070afd416fc77e20981c60b7c7e9521ba343678c5349"
+    },
+    "llama8b_random": {
+      "repo": "meta-llama/Llama-3.1-8B",
+      "reference_block": 12,
+      "init_seed": 0
+    },
+    "xlstm": {
+      "repo": "NX-AI/xLSTM-7b",
+      "reference_block": 12,
+      "blocks": 32,
+      "revision": "9dc507bd0939cf372a4a4f667335651d8e49dddb",
+      "kernel_settings": {
+        "mode": "inference",
+        "chunk_size": 64,
+        "chunkwise_kernel": "chunkwise--triton_xl_chunk",
+        "sequence_kernel": "native_sequence__triton",
+        "step_kernel": "triton",
+        "autocast_kernel_dtype": "float32",
+        "inference_state_dtype": "float32"
+      }
+    },
+    "olmo2_5b": {
+      "repo": "allenai/OLMo-2-1124-7B",
+      "reference_block": 12,
+      "revision": "ea9a026581be70db65a9463c0b8a28ae39d79301",
+      "checkpoint": "stage1-step1000-tokens5B"
+    },
+    "olmo2_42b": {
+      "repo": "allenai/OLMo-2-1124-7B",
+      "reference_block": 12,
+      "revision": "35f054c4c53d49a7e198ce6e76588b1acab93455",
+      "checkpoint": "stage1-step10000-tokens42B"
+    },
+    "olmo2_210b": {
+      "repo": "allenai/OLMo-2-1124-7B",
+      "reference_block": 12,
+      "revision": "e6ecf9bf3025bc8bcf4346413f7913194077ba2a",
+      "checkpoint": "stage1-step50000-tokens210B"
+    },
+    "olmo2_839b": {
+      "repo": "allenai/OLMo-2-1124-7B",
+      "reference_block": 12,
+      "revision": "45d6a453ddeb07f3db7b8dbba878f3cec2e0da11",
+      "checkpoint": "stage1-step200000-tokens839B"
+    },
+    "olmo2_1678b": {
+      "repo": "allenai/OLMo-2-1124-7B",
+      "reference_block": 12,
+      "revision": "1fdb9ee53a860a4ec10889401f5ef2255cdf88b3",
+      "checkpoint": "stage1-step400000-tokens1678B"
+    },
+    "olmo2_3896b": {
+      "repo": "allenai/OLMo-2-1124-7B",
+      "reference_block": 12,
+      "revision": "c0371f4281bf2376207646c6b62ddc6c442c7577",
+      "checkpoint": "stage1-step928646-tokens3896B"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+# Probe fitting. Install the PyTorch build for your hardware first.
+torch>=2.7
+numpy>=1.26
+torchsort
+# Llama and OLMo extraction. Other model environments are listed in EXPERIMENTS.md.
+transformers>=4.53.0.dev0,<4.54
+tokenizers==0.21.1
+accelerate

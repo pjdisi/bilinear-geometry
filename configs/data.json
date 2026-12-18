@@ -1,0 +1,149 @@
+{
+  "splits": {
+    "seed": 0,
+    "n_train": 300,
+    "n_validation": 50,
+    "n_test": 50,
+    "n_sentences": 20
+  },
+  "vocabulary": {
+    "family": {
+      "ordinary": [
+        "Alice",
+        "Andrew",
+        "Anna",
+        "Arthur",
+        "Ben",
+        "Blake",
+        "Bob",
+        "Brian",
+        "Daniel",
+        "David",
+        "Edward",
+        "Emily",
+        "Emma",
+        "Eric",
+        "Frank",
+        "George",
+        "Grace",
+        "Henry",
+        "Jack",
+        "James",
+        "Jane",
+        "Jason",
+        "John",
+        "Kate"
+      ],
+      "names": [
+        "Kevin",
+        "Laura",
+        "Leo",
+        "Luke",
+        "Maria",
+        "Mark",
+        "Mary",
+        "Michael",
+        "Paul"
+      ]
+    },
+    "math": {
+      "ordinary": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n"
+      ],
+      "names": [
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ]
+    },
+    "spatial": {
+      "ordinary": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N"
+      ],
+      "names": [
+        "O",
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "W",
+        "X",
+        "Y",
+        "Z"
+      ]
+    },
+    "transport": {
+      "ordinary": [
+        "Paris",
+        "York",
+        "Kent",
+        "Nice",
+        "Bern",
+        "Boston",
+        "Berlin",
+        "London",
+        "Austin",
+        "Dallas",
+        "Denver",
+        "Reading",
+        "Hamilton",
+        "Victoria",
+        "Forest",
+        "Lake",
+        "River"
+      ],
+      "names": [
+        "Oak",
+        "Park",
+        "Bay",
+        "Port",
+        "Stone",
+        "Rock",
+        "Wood",
+        "North",
+        "South",
+        "East",
+        "West",
+        "Green"
+      ]
+    }
+  }
+}

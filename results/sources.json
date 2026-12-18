@@ -1,0 +1,26 @@
+{
+  "paper_sha256": "ddea1334faaa526fee8486595500f9a3d7f6e4e4dc85b842d0d399b04f5f5c42",
+  "inputs_by_figure": {
+    "3": {
+      "source": "paper/polished-20261030/figures/semantic-domain-layerwise-source.json",
+      "sha256": "528db1cd895596fd65533a32b2408c69ec96d670a9a94b9e112a1bb5f33a3b1a"
+    },
+    "4": {
+      "source": "exports/cluster-queues/semantic-domain-olmo-20261107-repair1/campaign-results.json",
+      "sha256": "c0f522ef2704ae26b8b36acc2248dbd68153fc8afc9befad8501aba1c3614e95"
+    },
+    "5": {
+      "source": "exports/cluster-queues/semantic-domain-generalization-controls-20261107-repair1/campaign-results.json",
+      "sha256": "3c6715d37e9aa8002ac69aca6499777823786b9c06508604f5a18339b5d29c4a"
+    },
+    "6": {
+      "source": "exports/cluster-queues/semantic-domain-ranks-20261107-repair1/campaign-results.json",
+      "sha256": "c6738665fa929b7aef93726e55d701eb17685e56b18565beb2c23577a8ab0442"
+    },
+    "7": {
+      "source": "exports/cluster-queues/semantic-domain-composition-20261107/campaign-results.json",
+      "sha256": "86460cd46d65b001e3609b6889756a94708c0c5bb799d092fb2a56be688f66dd"
+    }
+  },
+  "scores_sha256": "e1ceb2fe74b3c80215c1cf0ef838c5a14baf94464fe2b0bb84f451416b8a9bd1"
+}
